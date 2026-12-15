@@ -1,0 +1,26 @@
+id,name,domain,country,primary_platform,tech_stack,tech_count,score
+S-01,Emerge Digital,emergedigital.co,India,WooCommerce,Cloudflare; GA4; Google Tag Manager; Mailchimp; Meta Pixel; Trustpilot; WooCommerce; WordPress,8,96
+S-02,Alkeme Design,alkeme.design,Romania,Wix,Cloudflare; GA4; Google Tag Manager; Microsoft Clarity; Trustpilot; Wix,6,92
+S-03,BETC,betc.com,France,WordPress,Cloudflare; GA4; Hotjar; Matomo; Next.js; WordPress,6,92
+S-04,Kookies,kookies.io,India,WooCommerce,Cloudflare; GA4; Google Tag Manager; Microsoft Clarity; Webflow; WooCommerce,6,92
+S-05,Sweet Lava,sweetlava.eu,Poland,WooCommerce,Astro; GA4; PrestaShop; Sanity; Shopware; WooCommerce,6,92
+S-06,Websource,websource.fr,France,PrestaShop,Cloudflare; GA4; Klaviyo; Meta Pixel; PrestaShop; Trustpilot,6,92
+S-07,BitzStudio,bitzstudio.com,Pakistan,WooCommerce,GA4; Tawk.to; Trustpilot; WooCommerce; WordPress,5,90
+S-08,Colville-Walker,colville-walker.com,United Kingdom,Sanity,Cloudflare; GA4; Next.js; Sanity; Vercel,5,90
+S-09,Conception Graphica,conceptiongraphica.com,Canada,WooCommerce,GA4; Google Tag Manager; Meta Pixel; WooCommerce; WordPress,5,90
+S-10,DoodleWeb,doodleweb.ca,United States,WooCommerce,Cloudflare; Contentful; HubSpot; Webflow; WooCommerce,5,90
+S-11,Esterea,esterea.com,Spain,WooCommerce,GA4; Meta Pixel; PrestaShop; WooCommerce; WordPress,5,90
+S-12,HT&T Consulting,htt.it,Italy,WordPress,Cloudflare; Google Tag Manager; Klaviyo; Trustpilot; WordPress,5,90
+S-13,Hypex Media,hypexmedia.de,Germany,WooCommerce,Contentful; Next.js; Trustpilot; Vercel; WooCommerce,5,90
+S-14,Mira Visions,miravisions.com,Canada,WooCommerce,GA4; Next.js; Trustpilot; Vercel; WooCommerce,5,90
+S-15,Most Studios,moststudios.com,Sweden,Sanity,Google Tag Manager; Klarna; Next.js; Sanity; Vercel,5,90
+S-16,Netpeak,netpeak.bg,Ukraine,Webflow,Cloudflare; Google Tag Manager; Mailchimp; Trustpilot; Webflow,5,90
+S-17,SkyWebTech,skywebtech.net,India,WooCommerce,Cloudflare; GA4; Meta Pixel; WooCommerce; WordPress,5,90
+S-18,Blue Beetle,bluebeetle.ae,United Arab Emirates,Webflow,Cloudflare; Google Tag Manager; Strapi; Webflow,4,88
+S-19,Cibernatural,cibernatural.com,Spain,WooCommerce,Cloudflare; GA4; Matomo; WooCommerce,4,88
+S-20,Columbus Marketing Experts,columbusmarketingexperts.com,United States,WooCommerce,Cloudflare; GA4; WooCommerce; WordPress,4,88
+S-21,Comaxx,comaxx.nl,Netherlands,Shopware,Google Tag Manager; HubSpot; Shopware; WordPress,4,88
+S-22,Fifty and Fifty,fiftyandfifty.org,United States,Webflow,Cloudflare; Google Tag Manager; Mailchimp; Webflow,4,88
+S-23,FLE-media,fle-media.de,Germany,WooCommerce,GA4; Meta Pixel; WooCommerce; WordPress,4,88
+S-24,House of Karma Creative Agency,hokdetroit.com,United States,WooCommerce,Cloudflare; GA4; Google Tag Manager; WooCommerce,4,88
+S-25,Liquid Lemon,liquidlemon.co,United States,Shopify,Cloudflare; Google Tag Manager; Klaviyo; Shopify,4,88

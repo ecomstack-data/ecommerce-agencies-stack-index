@@ -45,12 +45,13 @@ Commercial single-user license: internal business use, client work, research and
 
 ## Links
 
-- [Free sample CSV (25 rows, no emails)](ecommerce-agencies-stack-index-sample.csv): free download for evaluation
+- [Free sample CSV (25 rows, no emails)](https://ecomstack-data.github.io/ecommerce-agencies-stack-index/sample.csv): free download for evaluation
+- [Product page](https://ecomstack-data.github.io/ecommerce-agencies-stack-index/): dataset overview, column list and live preview
 - [Buy the full dataset — $29 one-time](https://ecomstack.gumroad.com/l/zdobzj): instant ZIP download via Gumroad
-- [Privacy and data policy](privacy.html): data sources, GDPR basis and removal requests
+- [Privacy and data policy](https://ecomstack-data.github.io/ecommerce-agencies-stack-index/privacy.html): data sources, GDPR basis and removal requests
 - [Contact / removal requests](mailto:ecomstackindex@gmail.com): email ecomstackindex@gmail.com with the domain in question
 
 ## Optional
 
-- Landing page: index.html (product overview, pricing and live preview of the sample)
+- Landing page: https://ecomstack-data.github.io/ecommerce-agencies-stack-index/ (product overview, pricing and live preview of the sample)
 - Monthly updates ($19/mo): launching soon — email ecomstackindex@gmail.com to request the checkout link
