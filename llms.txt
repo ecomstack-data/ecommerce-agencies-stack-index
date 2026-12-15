@@ -1,0 +1,56 @@
+# E-commerce Agencies Stack Index
+
+> Curated B2B dataset of 207 verified e-commerce and web agencies from 29 countries, with detected technology stacks, 28 columns and 174 public business emails. One-time purchase: $29 (USD), instant ZIP download. Free 25-row sample CSV available.
+
+The dataset is built from open Wikidata records (CC0), English Wikipedia category listings (CC BY-SA 4.0) and one polite crawl per public homepage (robots.txt respected). Public business data only; no personal or consumer data.
+
+## Dataset facts
+
+- Rows (agencies): 207
+- Countries: 29
+- Public business emails: 174 (84.1% of rows)
+- Columns: 28
+- Detected technologies: 36 (WordPress, WooCommerce, Webflow, Next.js, Shopify, GA4, Google Tag Manager, Cloudflare, Vercel and more)
+- Version: 1.0.0
+- Price: $29 USD one-time, commercial single-user license
+- Format: ZIP containing full.csv, full.json, leads.csv, manifest.json, README.md and LICENSE.txt
+- Sample: free 25-row CSV with no emails (name, domain, country, primary platform, tech stack, tech count, score)
+
+## Quality gate
+
+Every row in the full dataset passed the same checks:
+
+- Homepage returned HTTP 200 at crawl time (dead and parked domains removed)
+- At least one technology detected from the live site (HTML + HTTP headers)
+- Homepage classified as an agency, not a webshop, SaaS product, template shop or ad network
+- Public business email extracted from the agency's own website (technical mailboxes such as noreply@, wordpress@, sentry@, placeholders and free webmail addresses removed)
+
+## Columns (28)
+
+`id`, `name`, `domain`, `website`, `country`, `industry`, `founded`, `employees`, `primary_platform`, `tech_stack`, `tech_count`, `tech_categories`, `email`, `emails`, `linkedin`, `instagram`, `twitter`, `facebook`, `youtube`, `github`, `page_title`, `meta_description`, `http_status`, `score`, `quality_flags`, `source`, `source_url`, `fetched_at`.
+
+## Who it is for
+
+- SaaS and app founders looking for integration or reseller partners
+- Agencies searching for white-label suppliers or mapping competitors
+- Recruiters and market analysts tracking platform adoption by country
+
+## Limitations
+
+Tech detection is heuristic and strongest for WordPress, WooCommerce, Webflow, Next.js, GA4 and Cloudflare. About 16% of rows have no public email on the agency's site, and country is unknown for about 20% of rows. Treat the dataset as a high-signal starting list, not a guarantee.
+
+## License
+
+Commercial single-user license: internal business use, client work, research and derivative analyses are permitted. Redistribution, resale, sublicensing, public upload or publishing the raw dataset (in whole or substantial part) is prohibited.
+
+## Links
+
+- [Free sample CSV (25 rows, no emails)](ecommerce-agencies-stack-index-sample.csv): free download for evaluation
+- [Buy the full dataset — $29 one-time](https://ecomstack.gumroad.com/l/zdobzj): instant ZIP download via Gumroad
+- [Privacy and data policy](privacy.html): data sources, GDPR basis and removal requests
+- [Contact / removal requests](mailto:ecomstackindex@gmail.com): email ecomstackindex@gmail.com with the domain in question
+
+## Optional
+
+- Landing page: index.html (product overview, pricing and live preview of the sample)
+- Monthly updates ($19/mo): launching soon — email ecomstackindex@gmail.com to request the checkout link
